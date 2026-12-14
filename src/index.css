@@ -1,0 +1,53 @@
+:root {
+  font-family: 'Noto Sans SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  color: #24292f;
+  background: #f6f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --ink: #24292f;
+  --muted: #656d76;
+  --subtle: #8c959f;
+  --line: #d8dee4;
+  --canvas: #f6f8fa;
+  --green: #1f883d;
+  --green-dark: #1a7f37;
+  --purple: #6f42c1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #0969da66;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: #ddf4ff;
+}
